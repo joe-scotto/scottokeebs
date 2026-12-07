@@ -4,4 +4,5 @@ The Scotto8 is a 8-key macropad that utilizes a 2-stroke system to get full alph
 
 You can read more about the components and how to build it [here](https://scottokeebs.com/blogs/macropads/scotto8-handwired-macropad).
 
-<!-- ![Scotto9](https://user-images.githubusercontent.com/8194147/191654573-d30a7cf3-2570-4f49-9b5f-de466acb5bc8.jpg) -->
+<img width="3762" height="2116" alt="MOOD_1796488773830" src="https://github.com/user-attachments/assets/81264885-9213-419a-bb60-697514976161" />
+

@@ -1,0 +1,7 @@
+#pragma once
+
+// Vial
+#define VIAL_KEYBOARD_UID {0x6F, 0xBD, 0xA7, 0xED, 0x7F, 0x87, 0x4D, 0xEF}
+#define VIAL_UNLOCK_COMBO_ROWS {3, 3}
+#define VIAL_UNLOCK_COMBO_COLS {0, 1}
+#define DYNAMIC_KEYMAP_LAYER_COUNT 9

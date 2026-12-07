@@ -20,7 +20,7 @@
   "url": "https://scottokeebs.com",
   "usb": {
     "device_version": "1.0.0",
-    "pid": "0x0003",
+    "pid": "0x0049",
     "vid": "0x534B"
   },
   "layouts": {
